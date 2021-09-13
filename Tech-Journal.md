@@ -14,6 +14,7 @@
   * switchport access: assigns this port to a VLAN
   * switchport mode
   * switchport trunk
+  * switchport access
   * interface range FastEthernet 0/x-y: let's you configure multiple ports at one time
   * switchport access vlan x: defines the vlan for all ports in the range
 
