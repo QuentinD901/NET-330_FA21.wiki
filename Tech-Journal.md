@@ -17,11 +17,11 @@
   * switchport access
   * interface range FastEthernet 0/x-y: let's you configure multiple ports at one time
   * switchport access vlan x: defines the vlan for all ports in the range
+  * ip address 10.25.100.1 255.255.255.0: sets the ip address of 10.25.100.1 for vlan 100 on a routing switch
 
 * Routing
   * ip routing
   * interface vlan ID
-  * ip address 10.25.100.1 255.255.255.0: sets the ip address of 10.25.100.1 for vlan 100 on a routing switch
 
 ## Week 3 
 
