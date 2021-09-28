@@ -59,7 +59,7 @@
       * Outside: 
         * ```bash
               ip nat outside
-              ```
+
     * Commands For Static NAT
       * ip nat inside source static _private IP_ _Public IP_
       * example: ip nat inside source static 10.0.0.2 50.0.0.1
