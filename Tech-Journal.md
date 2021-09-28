@@ -62,7 +62,7 @@
           ip nat outside
 
     * Commands For Static NAT
-      * ``` bash 
+      * ```bash 
         ip nat inside source static Private IP Public IP
       * example: 
       * ```bash 
