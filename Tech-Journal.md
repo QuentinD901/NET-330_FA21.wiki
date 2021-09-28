@@ -69,13 +69,19 @@
         ip nat inside source static 10.0.0.2 50.0.0.1
 
   * Lab 5-2: PAT
-    * Commands to Configure PAT
-      * ```bash 
-        ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
-      * ```bash 
-        access-list 1 permit 192.168.0.0 0.0.0.255
-      * ```bash 
-        ip nat inside source list 1 pool test overload
+    * Commands to Configure PAT:
+
+      * Creates an address pool named "test" for the Public IPs that the 192.168.0.X can use (they share ONE IP)
+        * ```bash 
+            ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+
+      * Creates an Access List that specifies which client can use the Public IP created above    
+        * ```bash 
+          access-list 1 permit 192.168.0.0 0.0.0.255
+
+      * Assigns the Pool and Access List to the interface with NAT
+        * ```bash 
+          ip nat inside source list 1 pool test overload
 
 ## Week 6 
 
