@@ -58,11 +58,11 @@
         * ip nat inside
       * Outside: 
         * ```bash
-              ip nat outside
+          ip nat outside
 
     * Commands For Static NAT
       * ``` bash 
-        ip nat inside source static _Private IP Public IP_
+        ip nat inside source static Private IP Public IP
       * example: 
       * ```bash 
         ip nat inside source static 10.0.0.2 50.0.0.1
