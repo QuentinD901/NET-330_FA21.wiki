@@ -73,7 +73,7 @@
 
       * Creates an address pool named "test" for the Public IPs that the 192.168.0.X can use (they share ONE IP)
         * ```bash 
-            ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+          ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
 
       * Creates an Access List that specifies which client can use the Public IP created above    
         * ```bash 
