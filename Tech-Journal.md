@@ -72,6 +72,10 @@
     * Commands to Configure PAT
       * ```bash 
         ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+      * ```bash 
+        access-list 1 permit 192.168.0.0 0.0.0.255
+      * ```bash 
+        ip nat inside source list 1 pool test overload
 
 ## Week 6 
 
