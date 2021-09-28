@@ -23,8 +23,21 @@
   * ip routing
   * interface vlan ID
 
-## Week 3 
+## Week 3 - DHCP & Packet Tracer 
+  * Create Pools
+    * In server, Services > Enable DHCP
+    * Create a new Pool for each VLAN and add info (DG, DNS, start IP, subnet, max users, and TFTP)
 
+  * Working with serverPool
+    * serverPool is default and cannot be removed
+
+  * Assigning IP Helper
+    * on proper switch for each VLAN do:
+      * config t > interface VLAN _VLAN ID_ 
+      * ip helper-address _IP of DHCP_
+
+  * Issues
+    * None for lab 3-3
 ## Week 4 
 
 ## Week 5 
