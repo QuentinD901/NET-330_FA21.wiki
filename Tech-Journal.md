@@ -70,7 +70,8 @@
 
   * Lab 5-2: PAT
     * Commands to Configure PAT
-      * ```bash ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+      * ```bash 
+        ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
 
 ## Week 6 
 
