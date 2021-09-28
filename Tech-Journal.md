@@ -56,7 +56,7 @@
     * Setting NAT interface - Must be in the specific interface
       * Inside:
         * ```bash
-          -ip nat inside
+          ip nat inside
       * Outside: 
         * ```bash
           ip nat outside
@@ -67,6 +67,10 @@
       * example: 
       * ```bash 
         ip nat inside source static 10.0.0.2 50.0.0.1
+
+  * Lab 5-2: PAT
+    * Commands to Configure PAT
+      * ```bash ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
 
 ## Week 6 
 
