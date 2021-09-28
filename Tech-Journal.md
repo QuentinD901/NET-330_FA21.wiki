@@ -23,7 +23,7 @@
   * ip routing
   * interface vlan ID
 
-## Week 3 - DHCP & Packet Tracer 
+## Week 3 - DHCP & PT 
   * Create Pools
     * In server, Services > Enable DHCP
     * Create a new Pool for each VLAN and add info (DG, DNS, start IP, subnet, max users, and TFTP)
@@ -38,7 +38,18 @@
 
   * Issues
     * None for lab 3-3
-## Week 4 
+
+## Week 4 - Networking in PT
+  * Notes on Designing a Small Enterprise Network
+    * Plan twice, implement once! Make sure all IPs, VLans, subnets, etc are properly layed out before implementing
+    * Borders are useful in PT to help keep a picture of what goes where
+    * Useful commands:
+      * interface range FastEthernet 0/x-y: let's you configure multiple ports at one time
+      * switchport access vlan x: defines the vlan for all ports in the range
+      * ip address 10.25.100.1 255.255.255.0: sets the ip address of 10.25.100.1 for vlan 100 on a routing switch
+
+  * Issues
+    * MAKE SURE **IP HELPER-ADDRESS** is used! (ip helper-address _DHCP's IP_)
 
 ## Week 5 
 
