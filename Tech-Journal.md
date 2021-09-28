@@ -55,7 +55,8 @@
   * Lab 5-1: Static NAT
     * Setting NAT interface - Must be in the specific interface
       * Inside:
-        * ip nat inside
+        * ```bash
+          -ip nat inside
       * Outside: 
         * ```bash
           ip nat outside
