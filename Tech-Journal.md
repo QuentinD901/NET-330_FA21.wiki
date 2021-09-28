@@ -63,7 +63,8 @@
     * Commands For Static NAT
       * ``` bash 
              ip nat inside source static _private IP_ _Public IP_
-      * example: ```bash 
+      * example: 
+      * ```bash 
         ip nat inside source static 10.0.0.2 50.0.0.1
 
 ## Week 6 
