@@ -83,14 +83,6 @@
         * ```bash 
           ip nat inside source list 1 pool test overload
 
-      * Assigns NAT Inside (Must be in private interface)
-        * ```bash 
-          ip nat inside 
-
-      * Assigns NAT Outside (Must be in private interface)
-        * ```bash 
-          ip nat outside 
-
 ## Week 6 
 
 ## Week 7 
