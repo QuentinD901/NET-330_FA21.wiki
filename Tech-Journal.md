@@ -87,7 +87,6 @@
         * ```bash 
           ip nat inside 
 
-
       * Assigns NAT Outside (Must be in private interface)
         * ```bash 
           ip nat outside 
